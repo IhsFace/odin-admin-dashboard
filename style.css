@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  grid-template-rows: auto 1fr;
+  min-height: 100vh;
+}
+
+nav {
+  grid-row: span 2;
+  color: white;
+  background-color: #1992d4;
+}
+
+main {
+  background-color: #e2e8f0;
+}
