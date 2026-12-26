@@ -9,10 +9,43 @@ body {
 
 nav {
   grid-row: span 2;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
   color: white;
   background-color: #1992d4;
 }
 
 main {
   background-color: #e2e8f0;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidebar-header,
+.sidebar-link li {
+  display: flex;
+  align-items: center;
+}
+
+.sidebar-link li {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.sidebar-link li svg {
+  width: 20px;
+  height: 20px;
+  fill: white;
+  margin: 8px 24px;
+}
+
+.sidebar-header svg {
+  width: 40px;
+  height: 40px;
+  fill: white;
+  margin: 0 16px;
 }
